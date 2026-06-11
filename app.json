@@ -3,11 +3,15 @@
     "name": "DemoProj",
     "slug": "DemoProj",
     "version": "1.0.0",
+
+    "jsEngine": "hermes",
+
     "orientation": "portrait",
     "icon": "./assets/images/icon.png",
     "scheme": "demoproj",
     "userInterfaceStyle": "automatic",
     "newArchEnabled": true,
+    
     "ios": {
       "supportsTablet": true
     },
@@ -23,7 +27,9 @@
     },
     "web": {
       "output": "static",
-      "favicon": "./assets/images/favicon.png"
+      "favicon": "./assets/images/favicon.png",
+      "bundler" : "metro"
+      
     },
     "plugins": [
       "expo-router",
